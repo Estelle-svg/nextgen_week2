@@ -1,0 +1,32 @@
+body {
+    background-color: gray;
+    margin: 100px;
+}
+.box {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+button {
+    border-radius: 30px;
+}
+#one {
+    background-color: rgb(86, 109, 227);
+}
+#two {
+    background-color: rgb(244, 189, 11);
+}
+#three {
+    background-color: purple;
+}
+#one:hover {
+    background-color: rgb(40, 118, 82);
+}
+#two:hover {
+    background-color: rgb(244, 11, 85);
+}
+#three:hover {
+    background-color: rgb(172, 230, 111);
+}

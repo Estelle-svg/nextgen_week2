@@ -1,0 +1,31 @@
+
+/* Give the <body> a background of #f4f4f4  */
+body{
+    background-color: #f4f4f4;
+}
+
+/* Make the element with id <header> have a navy background and white text  */
+#header {
+    background-color: navy;
+    color: white;
+}
+
+/* Make the .title class darkblue and 32px font-size  */
+.title {
+    color: darkblue;
+    font-size: 32px;
+}
+
+/* Make the .intro class italic and gray  */
+.intro {
+    font-style: italic;
+    color: gray;
+}
+/* Make all <li> elements blue (pick your own hex blue)  */
+li {
+    color: rgb(87, 87, 252);
+}
+.pic {
+    background-image: url(https://media.istockphoto.com/id/1136834574/photo/watzmann-in-alps-dramatic-reflection-at-sunset-national-park-berchtesgaden.jpg?s=612x612&w=0&k=20&c=TpbhKprAFth2Lss7ZCiK7R4d2N-YKt0d9Kh3BSpg9eI=);
+}
+
